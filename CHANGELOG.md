@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Move the privacy notes to `PRIVACY.md`; `GDPR-compliance.md` remains as a pointer for existing links.
+
 ## 2.3.1 - 2026-10-08
 
 - Add an interactive runner-settings submenu for timeout, retries, hashing, header checks, package upgrades, and GnuPG checks.

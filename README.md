@@ -174,7 +174,7 @@ Raw forwarded arguments and stdout/stderr tails are omitted from reports. Logs r
 
 State and report writes use atomic replacement. A failed replacement preserves the previous JSON. Reports represent the latest saved run, not a permanent history. Dry runs still write local logs, state, a report, and a runtime lock; they do not change USB images or set up Python.
 
-See [GDPR-compliance.md](GDPR-compliance.md) for the technical privacy notes.
+See [PRIVACY.md](PRIVACY.md) for the technical privacy notes.
 
 ## Troubleshooting
 
